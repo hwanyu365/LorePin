@@ -3,38 +3,38 @@
 ## [1.1.1] - 2026-12-04
 
 ### Changed
-- Interface 번호를 `120107` (Midnight 12.1.7) 로 갱신.
+- Updated the Interface number to `120107` (Midnight 12.1.7).
 
 ## [1.1.0] - 2026-11-15
 
 ### Added
-- 사용자 카테고리: 설정 패널에서 이름·아이콘(12개 중 선택)·색을 정해 만들고 지운다. 지우면 그 카테고리의 핀도 함께 지워진다 (확인 대화상자에 핀 수).
-- 핀 목록에서 여러 핀을 골라 카테고리를 한꺼번에 바꾸거나 지운다 (확인 대화상자).
-- 핀 목록의 카테고리 필터가 여러 개를 고르는 드롭다운으로 바뀌었다 → 카테고리가 많아도 폭이 그대로다.
-- ESC 로 LorePin 창(생성 팝업·상세 패널·목록)을 닫는다. 상세 패널에 저장하지 않은 변경이 있으면 버릴지 묻는다.
-- 설정 패널 제목에 애드온 버전을 표시한다.
+- Custom categories: create and delete them in the settings panel by choosing a name, an icon (one of 12), and a color. Deleting a category also deletes its pins (the confirmation dialog shows the pin count).
+- Select multiple pins in the pin list to change their category or delete them at once (with a confirmation dialog).
+- The category filter in the pin list is now a multi-select dropdown, so its width stays the same no matter how many categories there are.
+- ESC closes LorePin windows (creation popup, detail panel, list). If the detail panel has unsaved changes, you are asked whether to discard them.
+- The settings panel title shows the addon version.
 
 ### Changed
-- 입력 오류는 [저장] 버튼을 막고 마우스를 올리면 이유를 보여 준다. 잘못된 좌표 칸은 빨간색이다.
-- 저장·실행 실패는 화면 상단 오류 문구로도 보인다 (채팅창에도 남음).
-- 핀 목록에서 행을 우클릭해도 상세 패널이 열린다.
+- Input errors disable the [Save] button, and hovering over it shows the reason. Invalid coordinate fields are shown in red.
+- Save and command failures are also shown as an error message at the top of the screen (still logged in chat).
+- Right-clicking a row in the pin list also opens the detail panel.
 
 ### Removed
-- `/lp detail <id>`·`/lp delete <id>` 명령 → 조회·삭제는 목록과 상세 패널에서 한다.
-- 설정 패널의 미니맵 항목 → 미니맵 핀 표시는 제공하지 않는다.
+- The `/lp detail <id>` and `/lp delete <id>` commands. View and delete pins from the list and the detail panel instead.
+- The minimap option in the settings panel. Showing pins on the minimap is not supported.
 
 ### Fixed
-- 공백만 있는 제목으로 핀이 저장되던 문제.
+- Pins could be saved with a title consisting only of whitespace.
 
 ## [1.0.2] - 2026-10-18
 
 ### Changed
-- Interface 번호를 `120105` (Midnight 12.1.5) 로 갱신.
+- Updated the Interface number to `120105` (Midnight 12.1.5).
 
 ## [1.0.1] - 2026-08-15
 
 ### Changed
-- Interface 번호를 `120100` (Midnight 12.1) 으로 갱신.
+- Updated the Interface number to `120100` (Midnight 12.1).
 
 ## [1.0.0] - 2026-04-18
 
