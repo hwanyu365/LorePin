@@ -36,7 +36,7 @@ Existing addons serve different purposes:
 ## Requirements
 
 - World of Warcraft: Midnight (12.0.0+)
-- Interface: 120105
+- Interface: 120107
 
 ## License
 
