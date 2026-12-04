@@ -6,7 +6,7 @@
 
 - `main` 최신 CI(`verify`·`review`) 통과
 - `LorePin.toc` 의 `## Version` 이 이번 태그 번호와 같음, `## Interface` 가 현재 Retail 빌드와 같음
-- `CHANGELOG.md` 에 이번 버전 절이 있음 → CurseForge 업로드의 changelog 가 이 절이다
+- `CHANGELOG.md` 에 이번 버전 절이 영어로 있음 → CurseForge 업로드의 changelog 가 이 절이다
 - `sh .github/spec-trace.sh` 의 `M MANUAL` TC 마다 게임 내 확인한 방법과 결과 → 하나라도 비면 태그를 만들지 않는다
   - PR 마다 게임 내 확인 결과를 PR 에 남기므로, 그 기록으로 갈음한다. TC 마다 확인한 PR 을 릴리스 노트 초안에 적는다.
   - 갈음하는 조건: 그 PR 의 확인 커밋부터 태그 대상 커밋까지 아래 허용 목록 밖의 변경이 없다. 허용 목록 밖이 하나라도 바뀌었으면 그 변경이 닿는 TC 를 태그 대상 커밋으로 다시 확인한다.
@@ -62,7 +62,7 @@
 1. 문제 버전 `vX.Y.Z` 와 마지막 정상 버전 `vA.B.C` 를 정한다.
 2. 이슈를 만들고(bugfix), 워크트리에서 문제 변경을 되돌린다.
    - 변경 일부만 문제면 해당 커밋만 `git revert`, 전부면 `git diff vA.B.C vX.Y.Z` 의 역을 적용한다.
-   - `LorePin.toc` 의 `## Version` 을 `X.Y.(Z+1)` 로, `CHANGELOG.md` 에 "vX.Y.Z 의 {변경} 되돌림" 절을 추가한다.
+   - `LorePin.toc` 의 `## Version` 을 `X.Y.(Z+1)` 로, `CHANGELOG.md` 에 "Reverted {change} from vX.Y.Z" 절을 추가한다.
 3. 일반 PR 절차(검증·리뷰·merge)를 거친다 → 롤백도 `main` 이력에 남아야 다음 릴리스가 문제 변경을 다시 싣지 않는다.
 4. `/adk:release X.Y.(Z+1)` → `/curseforge:deploy vX.Y.(Z+1)` 로 배포하고 1~3을 확인한다.
 5. 문제 버전 정리
